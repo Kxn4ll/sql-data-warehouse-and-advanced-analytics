@@ -184,11 +184,7 @@ To reproduce the data warehouse implementation:
 9. Execute the Gold DDL script to create the analytical views.
 10. Run the Gold layer transformation validation script.
 
-**Important:** Before executing the loading procedures, update the hardcoded CSV file paths in the `BULK INSERT` statements to match your local dataset directory. Ensure that the SQL Server service account has permission to access those files.
+## Configuration Note
 
-## Learning Reference
-
-This project was developed as part of my hands-on SQL Data Warehouse learning journey, using the SQL Data Warehouse project tutorials by **Data with Baraa** as a learning reference.
-
-The repository has been organized and extended with separate data quality assessment and validation scripts to document the checks performed across the Medallion layers.
+Update the CSV file paths in the `BULK INSERT` statements within the loading procedures to match your local dataset directory before execution. The SQL Server service account must also have read access to the specified files.
 ````
