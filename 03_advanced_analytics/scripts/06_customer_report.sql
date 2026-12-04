@@ -71,7 +71,7 @@ CASE
 	WHEN age between 20 and 29 THEN '20-29'
 	WHEN age between 30 and 39 THEN '30-39'
 	WHEN age between 40 and 49 THEN '40-49'
-	ELSE '50 and adove'
+	ELSE '50 and above'
 END AS age_group,
 CASE
 	WHEN lifespan >= 12 AND total_sales > 5000 THEN 'VIP'
