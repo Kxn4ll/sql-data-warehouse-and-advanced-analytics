@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project builds an interactive three-page Power BI executive dashboard on top of the Gold Layer from the SQL Data Warehouse project. Using a star-schema model and a cohesive purple-gradient visual theme, the report presents executive sales performance, customer value and retention behavior, and product revenue and margin dynamics with synchronized cross-page slicers[cite: 4].
+This project builds an interactive three-page Power BI executive dashboard on top of the Gold Layer from the SQL Data Warehouse project. Using a star-schema model and a cohesive purple-gradient visual theme, the report presents executive sales performance, customer value and retention behavior, and product revenue and margin dynamics with synchronized cross-page slicers.
 
 ## Dashboard Pages & Structure
 
@@ -21,6 +21,8 @@ Provides a high-level view of business performance across time and geographies.
 - Synchronized global slicers for **Year**, **Country**, and **Category**.
 - Executive KPI cards and trend/regional visuals for top-line tracking.
 
+![Executive Sales Dashboard](https://raw.githubusercontent.com/Kxn4ll/sql-data-warehouse-and-advanced-analytics/main/04_power_bi_dashboard/screenshots/01_executive_sales.png)
+
 ### 2. Customer Insights
 Consolidates customer activity, spending efficiency, and loyalty metrics.
 Key metrics and visuals include:
@@ -29,6 +31,8 @@ Key metrics and visuals include:
 - **Repeat Customer Rate %**
 - Top high-value customers table (with tie handling) alongside demographic and purchasing breakdowns.
 
+![Customer Insights Dashboard](https://raw.githubusercontent.com/Kxn4ll/sql-data-warehouse-and-advanced-analytics/main/04_power_bi_dashboard/screenshots/02_customers.png)
+
 ### 3. Product & Margin Analysis
 Evaluates SKU performance, sales volume, and profitability across categories and subcategories.
 Key metrics and visuals include:
@@ -36,6 +40,8 @@ Key metrics and visuals include:
 - **Total Quantity Sold**
 - **Active Subcategories**
 - Top products performance table, subcategory revenue vs. gross margin % combo chart, and category/subcategory profit distribution.
+
+![Product and Margin Analysis Dashboard](https://raw.githubusercontent.com/Kxn4ll/sql-data-warehouse-and-advanced-analytics/main/04_power_bi_dashboard/screenshots/03_product_margin.png)
 
 ## Key BI & Modeling Concepts
 
