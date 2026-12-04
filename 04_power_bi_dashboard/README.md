@@ -53,11 +53,11 @@ It uses the following views:
 - `gold.dim_customers`
 - `gold.dim_products`
 
-The Data Warehouse must be created and populated before refreshing or modeling the Power BI dataset[cite: 4].
+The Data Warehouse must be created and populated before refreshing or modeling the Power BI dataset.
 
 ## Execution
 
-1. Complete the Data Warehouse project and ensure the Gold Layer views (`fact_sales`, `dim_customers`, `dim_products`) are available[cite: 4].
+1. Complete the Data Warehouse project and ensure the Gold Layer views (`fact_sales`, `dim_customers`, `dim_products`) are available.
 2. Connect Power BI Desktop to the SQL Server database containing the Gold Layer views.
 3. Verify the star-schema relationships and refresh the dataset.
 4. Open `sales_customer_product_dashboard.pbix` and navigate across **Executive Sales**, **Customer Insights**, and **Product & Margin Analysis**.
