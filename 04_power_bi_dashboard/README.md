@@ -29,7 +29,7 @@ Key metrics and visuals include:
 - **Active Customers**
 - **Sales per Customer**
 - **Repeat Customer Rate %**
-- Top high-value customers table (with tie handling) alongside demographic and purchasing breakdowns.
+- Top high-value customers table alongside demographic and purchasing breakdowns.
 
 ![Customer Insights Dashboard](https://raw.githubusercontent.com/Kxn4ll/sql-data-warehouse-and-advanced-analytics/main/04_power_bi_dashboard/screenshots/02_customers.png)
 
